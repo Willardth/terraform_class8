@@ -13,7 +13,7 @@ I want to be a <Cloud engineer>
 
 I want to live out of the US <just not sure yet>
 
-I want my legacy to be <He loves Jesus and showed it to others>
+I want my legacy to be <>
 
 
 if you need to put info in a file  echo "message stuff" >> file name
